@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Letter Rush — Hayvan Bitki Şehir</title>
+<style>
+  :root { --bg:#0E1B2A; --surface:#16263A; --green:#4CAF50; --blue:#2196F3; --orange:#FF9800; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:#fff; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 24px; }
+  .hero { text-align:center; }
+  .icon { width:104px; height:104px; border-radius:24px; background:linear-gradient(135deg,var(--orange),var(--green),var(--blue)); display:inline-flex; align-items:center; justify-content:center; font-size:44px; box-shadow:0 10px 32px rgba(76,175,80,.4); }
+  h1 { font-size:34px; margin:18px 0 6px; }
+  .sub { color:#9fb3c8; margin:0 0 8px; }
+  .badges span { display:inline-block; margin:4px; padding:6px 12px; border-radius:20px; font-size:13px; font-weight:600; }
+  .shots { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin:28px 0; }
+  .shots img { width:160px; border-radius:18px; border:1px solid #243a52; }
+  .links { text-align:center; margin:28px 0; }
+  .links a { display:inline-block; margin:6px; padding:12px 22px; border-radius:14px; background:var(--green); color:#fff; text-decoration:none; font-weight:600; }
+  .links a.alt { background:var(--surface); border:1px solid #2c4a66; }
+  footer { text-align:center; color:#6b8299; font-size:13px; margin-top:40px; }
+  ul { color:#cfe0ee; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="icon">🐾🌿🏙️</div>
+      <h1>Letter Rush</h1>
+      <p class="sub">Hayvan Bitki Şehir — online word category game</p>
+      <div class="badges">
+        <span style="background:rgba(255,152,0,.2);color:#FF9800">🐾 Hayvan</span>
+        <span style="background:rgba(76,175,80,.2);color:#4CAF50">🌿 Bitki</span>
+        <span style="background:rgba(33,150,243,.2);color:#2196F3">🏙️ Şehir</span>
+        <span style="background:rgba(156,39,176,.2);color:#CE93D8">👤 İsim</span>
+        <span style="background:rgba(0,188,212,.2);color:#26C6DA">📦 Eşya</span>
+        <span style="background:rgba(255,193,7,.2);color:#FFC107">🌍 Ülke</span>
+      </div>
+    </div>
+
+    <div class="shots">
+      <img src="../store/screenshots/01_home.png" alt="Home">
+      <img src="../store/screenshots/02_lobby.png" alt="Lobby">
+      <img src="../store/screenshots/03_game.png" alt="Game">
+      <img src="../store/screenshots/04_reveal.png" alt="Results">
+    </div>
+
+    <p style="text-align:center;color:#cfe0ee">
+      Arkadaşlarınla gerçek zamanlı yarış veya botlara karşı tek başına oyna.
+      Rastgele harf gelir, 6 kategoriyi doldur, ilk biten <b>STOP</b> desin!
+    </p>
+
+    <ul>
+      <li>Gerçek zamanlı online çok oyunculu (8 kişiye kadar)</li>
+      <li>6 kategori — istediğini aç/kapat</li>
+      <li>Otomatik puanlama + tartışmalı cevaplar için oylama</li>
+      <li>Bot oyuncular (kolay / orta / zor)</li>
+      <li>Davet linki, avatarlar, ses ve titreşim</li>
+    </ul>
+
+    <div class="links">
+      <a href="privacy.html">Gizlilik Politikası</a>
+      <a class="alt" href="support.html">Destek / Support</a>
+    </div>
+
+    <footer>© 2026 Letter Rush · zekigalip@live.com</footer>
+  </div>
+</body>
+</html>

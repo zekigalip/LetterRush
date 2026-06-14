@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Sadece giriş yapmış (anonim) kullanıcılar erişebilir.
+    // Uygulama açılışta Firebase Anonymous Auth ile giriş yapar; böylece
+    // uygulamayı kullanmayan rastgele internet trafiği engellenir.
+    // Ek sertleştirme için Firebase App Check önerilir.
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    match /rooms/{room} {
+      allow read: if signedIn();
+
+      // Oda oluşturma/güncelleme: en fazla 8 oyuncu, makul alanlar.
+      // (Oda kodu doküman ID'sidir, ayrı alan değildir.)
+      allow create, update: if signedIn()
+        && request.resource.data.players is map
+        && request.resource.data.players.size() <= 8
+        && request.resource.data.status is string;
+
+      allow delete: if signedIn();
+
+      // Tur cevapları / oylar.
+      match /rounds/{round} {
+        allow read, write: if signedIn();
+      }
+    }
+  }
+}

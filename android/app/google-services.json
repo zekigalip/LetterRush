@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "499525642003",
+    "project_id": "hbs-oyun-7098",
+    "storage_bucket": "hbs-oyun-7098.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499525642003:android:4048f1e83a5b13ff039ce6",
+        "android_client_info": {
+          "package_name": "com.zeki.hayvan_bitki_sehir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaKSL875_6KNqyoXAOK4j0BeoJtKipuJw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
